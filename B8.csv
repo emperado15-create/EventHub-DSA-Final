@@ -1,0 +1,10 @@
+benchmark,variant,scenario,n,ops_per_trial,trials,median_ns_total,min_ns_total,max_ns_total,mean_ns_total,median_ns_per_op,notes
+B8,Linear search (DynamicArray.indexOf),hits and misses,1000,2000,11,5989633,5899703,7205132,6117546,2994.82,
+B8,Binary search (sorted array),hits and misses,1000,2000,15,240705,219769,4335376,524186,120.35,
+B8,"Build the sorted index (merge sort, once)",sort n titles,1000,1,11,750600,691287,4837389,1499087,750600.00,cost paid once; then reused until the catalog changes
+B8,Linear search (DynamicArray.indexOf),hits and misses,10000,2000,11,182578763,127472989,217157736,173932748,91289.38,
+B8,Binary search (sorted array),hits and misses,10000,2000,15,349747,333131,374851,348126,174.87,
+B8,"Build the sorted index (merge sort, once)",sort n titles,10000,1,11,2998333,2964696,3381297,3031061,2998333.00,cost paid once; then reused until the catalog changes
+B8,Linear search (DynamicArray.indexOf),hits and misses,100000,2000,5,856853514,807477254,911796391,857516727,428426.76,
+B8,Binary search (sorted array),hits and misses,100000,2000,15,1212685,1152631,1459814,1239635,606.34,
+B8,"Build the sorted index (merge sort, once)",sort n titles,100000,1,7,80185865,72886196,86508678,79970227,80185865.00,cost paid once; then reused until the catalog changes

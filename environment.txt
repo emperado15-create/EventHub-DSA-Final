@@ -1,0 +1,8 @@
+Benchmark environment
+Date: 2026-12-10T16:57:30.994418870
+Java version: 21.0.13.1 (OpenJDK 64-Bit Server VM, Ubuntu)
+Operating system: Linux 6.18.44-fc-v1478 (amd64)
+Available processors: 1
+Maximum heap: 1979 MB
+Warm-up per case: at least 3 runs and at least 300 ms of executing the measured code (not recorded)
+Timing: System.nanoTime(); median of the timed trials is the headline value

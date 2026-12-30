@@ -1,0 +1,13 @@
+benchmark,variant,scenario,n,ops_per_trial,trials,median_ns_total,min_ns_total,max_ns_total,mean_ns_total,median_ns_per_op,notes
+B5,DynamicArray add (grows by doubling),append n items,1000,1000,15,35546,34543,66102,41151,35.55,resizes=8 finalCapacity=1024
+B5,"DynamicArray add (pre-sized, no resize)",append n items,1000,1000,15,4883,4677,607208,45351,4.88,resizes=0
+B5,java.util.ArrayList add (reference),append n items,1000,1000,15,38978,9819,3024186,236896,38.98,
+B5,DynamicArray add (grows by doubling),append n items,10000,10000,15,43283,39937,66227,44973,4.33,resizes=12 finalCapacity=16384
+B5,"DynamicArray add (pre-sized, no resize)",append n items,10000,10000,15,74806,72620,2421535,242501,7.48,resizes=0
+B5,java.util.ArrayList add (reference),append n items,10000,10000,15,118902,111493,144785,123473,11.89,
+B5,DynamicArray add (grows by doubling),append n items,100000,100000,15,304451,264914,460321,313906,3.04,resizes=15 finalCapacity=131072
+B5,"DynamicArray add (pre-sized, no resize)",append n items,100000,100000,15,184471,151572,318559,197649,1.84,resizes=0
+B5,java.util.ArrayList add (reference),append n items,100000,100000,15,187130,182301,382440,219080,1.87,
+B5,DynamicArray add (grows by doubling),append n items,1000000,1000000,9,8128333,6663689,11316100,8606809,8.13,resizes=18 finalCapacity=1048576
+B5,"DynamicArray add (pre-sized, no resize)",append n items,1000000,1000000,9,2112494,1764071,2323682,2078766,2.11,resizes=0
+B5,java.util.ArrayList add (reference),append n items,1000000,1000000,9,3029195,2448877,3836555,3014917,3.03,

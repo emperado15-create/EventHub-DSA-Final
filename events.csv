@@ -1,0 +1,9 @@
+eventId,title,description,startDateTime,capacity,status
+EV-001,Intro to Data Structures Workshop,"Hands-on session on arrays, lists and stacks.",2026-12-14T09:00,30,OPEN
+EV-002,Career Talk: Software Engineering,Guest speakers from local IT companies.,2026-12-14T09:00,2,OPEN
+EV-003,Research Writing Seminar,Writing and citing a technical paper.,2026-12-15T13:30,50,OPEN
+EV-004,Java Programming Bootcamp,From classes to a small GUI application.,2026-12-16T08:00,25,OPEN
+EV-005,Cybersecurity Awareness Forum,Staying safe online on and off campus.,2026-12-17T14:00,40,OPEN
+EV-006,Student Leadership Summit,Planning and running student activities.,2026-12-18T10:00,100,OPEN
+EV-007,Data Science Basics Talk,What data scientists do and how to start.,2026-12-19T15:00,20,OPEN
+EV-008,Mobile App Design Workshop,Registration closed.,2026-12-12T10:00,15,CLOSED

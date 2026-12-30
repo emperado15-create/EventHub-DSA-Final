@@ -1,0 +1,7 @@
+benchmark,variant,scenario,n,ops_per_trial,trials,median_ns_total,min_ns_total,max_ns_total,mean_ns_total,median_ns_per_op,notes
+B2,ChainedHashTable get,load factor 0.25,10000,10000,15,429046,390068,597367,441179,42.90,buckets=40000 actualLoad=0.250 maxChain=3
+B2,ChainedHashTable get,load factor 0.5,10000,10000,15,420057,385785,517170,431230,42.01,buckets=20000 actualLoad=0.500 maxChain=3
+B2,ChainedHashTable get,load factor 0.75,10000,10000,15,415278,378728,976765,495678,41.53,buckets=13333 actualLoad=0.750 maxChain=3
+B2,ChainedHashTable get,load factor 1.0,10000,10000,15,439473,409167,501953,445474,43.95,buckets=10000 actualLoad=1.000 maxChain=3
+B2,ChainedHashTable get,load factor 1.5,10000,10000,15,584317,551143,664652,596482,58.43,buckets=6667 actualLoad=1.500 maxChain=6
+B2,ChainedHashTable get,load factor 2.0,10000,10000,15,736127,677908,977949,783024,73.61,buckets=5000 actualLoad=2.000 maxChain=5

@@ -1,0 +1,7 @@
+benchmark,variant,scenario,n,ops_per_trial,trials,median_ns_total,min_ns_total,max_ns_total,mean_ns_total,median_ns_per_op,notes
+B10,EventHubSystem.save(),"events=n, students=n, reservations=2n",100,1,7,501983,462069,9628616,1821275,501983.00,files rewritten completely on every save
+B10,EventHubSystem.load(),"events=n, students=n, reservations=2n",100,1,7,5267133,2511816,7014893,5291664,5267133.00,includes rebuilding every structure
+B10,EventHubSystem.save(),"events=n, students=n, reservations=2n",1000,1,7,3464259,2090420,7808949,4437632,3464259.00,files rewritten completely on every save
+B10,EventHubSystem.load(),"events=n, students=n, reservations=2n",1000,1,7,35030004,27004522,37254555,32579365,35030004.00,includes rebuilding every structure
+B10,EventHubSystem.save(),"events=n, students=n, reservations=2n",5000,1,7,22681966,15715809,35349745,25413404,22681966.00,files rewritten completely on every save
+B10,EventHubSystem.load(),"events=n, students=n, reservations=2n",5000,1,7,242398869,195361749,400519801,279808787,242398869.00,includes rebuilding every structure

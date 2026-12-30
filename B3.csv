@@ -1,0 +1,13 @@
+benchmark,variant,scenario,n,ops_per_trial,trials,median_ns_total,min_ns_total,max_ns_total,mean_ns_total,median_ns_per_op,notes
+B3,EventBST insert all,random insert order,1000,1000,15,243504,217634,2766345,462247,243.50,heightAfter=25
+B3,EventBST search,random insert order,1000,1000,15,285332,265232,5006854,651159,285.33,height=25
+B3,EventBST insert all,ascending insert order,1000,1000,15,6712605,6590136,13123044,7198333,6712.61,heightAfter=1000
+B3,EventBST search,ascending insert order,1000,1000,15,5996167,5870683,15843336,7156342,5996.17,height=1000
+B3,EventBST insert all,random insert order,5000,5000,15,1007313,946723,1085075,1006952,201.46,heightAfter=28
+B3,EventBST search,random insert order,5000,5000,15,1160259,1096745,1253901,1165301,232.05,height=28
+B3,EventBST insert all,ascending insert order,5000,5000,15,155810998,146382699,189647312,159272978,31162.20,heightAfter=5000
+B3,EventBST search,ascending insert order,5000,5000,15,160334515,155591861,201344448,167983895,32066.90,height=5000
+B3,EventBST insert all,random insert order,10000,10000,15,2820632,2684914,3000012,2828404,282.06,heightAfter=31
+B3,EventBST search,random insert order,10000,10000,15,4453908,4200067,7125172,4818373,445.39,height=31
+B3,EventBST insert all,ascending insert order,10000,10000,7,725385612,687496320,788213494,727554015,72538.56,heightAfter=10000
+B3,EventBST search,ascending insert order,10000,10000,15,841403725,754207439,911188391,831820249,84140.37,height=10000

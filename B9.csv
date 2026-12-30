@@ -1,0 +1,13 @@
+benchmark,variant,scenario,n,ops_per_trial,trials,median_ns_total,min_ns_total,max_ns_total,mean_ns_total,median_ns_per_op,notes
+B9,Linear scan (tokenize each title),3-letter prefixes,1000,20,11,5399318,5161910,6148717,5479009,269965.90,
+B9,PrefixTree findByPrefix,3-letter prefixes,1000,20,15,211616,169652,4965853,529669,10580.80,nodes=1282 words=1046
+B9,"PrefixTree findByPrefix, first 8 only (autocomplete)",3-letter prefixes,1000,20,15,15143,14105,17364,15466,757.15,
+B9,Build the prefix tree (once),insert all title words,1000,1,9,1230914,1105870,5494557,2074109,1230914.00,cost paid once; then updated per event change
+B9,Linear scan (tokenize each title),3-letter prefixes,10000,20,11,115602011,101124861,254851559,140381468,5780100.55,
+B9,PrefixTree findByPrefix,3-letter prefixes,10000,20,15,2481061,2188010,2660314,2465467,124053.05,nodes=10282 words=10046
+B9,"PrefixTree findByPrefix, first 8 only (autocomplete)",3-letter prefixes,10000,20,15,13005,11961,14642,13175,650.25,
+B9,Build the prefix tree (once),insert all title words,10000,1,9,18930904,17077191,24826976,19785888,18930904.00,cost paid once; then updated per event change
+B9,Linear scan (tokenize each title),3-letter prefixes,50000,20,5,294931796,237375017,310857698,284237278,14746589.80,
+B9,PrefixTree findByPrefix,3-letter prefixes,50000,20,15,20483681,19450377,30280564,22187246,1024184.05,nodes=50282 words=50046
+B9,"PrefixTree findByPrefix, first 8 only (autocomplete)",3-letter prefixes,50000,20,15,5593,5435,42807,8454,279.65,
+B9,Build the prefix tree (once),insert all title words,50000,1,5,179651914,161840420,199042333,180579348,179651914.00,cost paid once; then updated per event change

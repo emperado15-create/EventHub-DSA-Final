@@ -1,0 +1,7 @@
+benchmark,variant,scenario,n,ops_per_trial,trials,median_ns_total,min_ns_total,max_ns_total,mean_ns_total,median_ns_per_op,notes
+B4,EventBST inOrder,random insert order,1000,1000,15,9262,8590,13725,9698,9.26,height=21
+B4,EventBST inOrder,random insert order,10000,10000,15,130245,122092,154493,133073,13.02,height=32
+B4,EventBST inOrder,random insert order,100000,100000,9,1786749,1697373,5659109,2220614,17.87,height=39
+B4,EventBST inOrder,ascending insert order (skewed),1000,1000,15,15760,15464,22922,16277,15.76,height=1000
+B4,EventBST inOrder,ascending insert order (skewed),5000,5000,15,78204,77488,101742,80770,15.64,height=5000
+B4,EventBST inOrder,ascending insert order (skewed),10000,10000,15,151662,142782,197872,160133,15.17,height=10000
