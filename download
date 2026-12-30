@@ -1,0 +1,11 @@
+# compiled classes
+out/
+*.class
+# the live data folder (created from sample-data on first run); never commit personal or test data
+data/
+# editor / OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
